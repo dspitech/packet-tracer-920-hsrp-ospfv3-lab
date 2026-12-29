@@ -1093,4 +1093,4 @@ Cette section complète les commandes de la section 6 : but, raison, résultat e
 
 ---
 
-*Document non officiel. Cisco et Packet Tracer sont des marques de Cisco Systems, Inc.*
+
